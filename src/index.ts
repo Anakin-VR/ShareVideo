@@ -45,10 +45,7 @@ async function airdropMediumVideo(videoUrl, title = "video.mp4") {
 }
 
 btn.onclick = () => {
-  airdropMediumVideo(
-    "https://10.250.0.101/video/files/testing/ocean.mp4",
-    "ocean.mp4"
-  );
+  airdropMediumVideo("bbb.mp4", "bbb.mp4");
 };
 // async function init() {}
 // init();
