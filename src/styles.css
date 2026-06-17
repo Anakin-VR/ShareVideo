@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+video {
+  background: grey;
+  width: 500px;
+  max-height: 100%;
+}
+
+video,
+button,
+code {
+  display: block;
+}
+
+code {
+  width: 500px;
+  height: 250px;
+  overflow: auto;
+  background: grey;
+}
